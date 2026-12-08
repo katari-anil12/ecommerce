@@ -1,0 +1,6 @@
+{
+  "name": "NORA — Luxury Winter Fashion",
+  "description": "Editorial winter apparel, heavyweight hoodies, tailored outerwear, and insulated footwear by NORA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
